@@ -8,6 +8,19 @@
 let damage = 30;
 // Start Coding Here
 
+//HOF ฟังก์ชันนี้สร้างเพื่อ
+function playerAction(callback) {
+    return callback(damage)
+}
+
+function attack(damage) {
+    return `💥 โจมตีสำเร็จ! สร้างความเสียหาย ${damage} แต้ม`
+}
+
+
+function runAway() {
+    return `😨 หนีสำเร็จ! รอดตายหวุดหวิด!`
+}
 
 // เมื่อ function นี้ทำงานจะเห็นผลลัพธ์ดังนี้
 console.log(playerAction(attack));  // 💥 โจมตีสำเร็จ! สร้างความเสียหาย 30 แต้ม

@@ -8,6 +8,24 @@
 */
 
 // Start Coding Here
+function  sendNotification(callback) {
+    return callback()
+}
+
+// ที่ไม่ใส่พารามิเตอร์อะไรเพราะ ไม่มีค่า input ให้ใส่เข้าไป
+function  postCreated() {
+    return `📝 แจ้งเตือน: โพสต์ของคุณถูกสร้างสำเร็จ!`
+}
+function  postLiked() {
+    return `👍 แจ้งเตือน: มีคนมากดไลค์โพสต์ของคุณ!`
+}
+function  postCommented() {
+    return `💬 แจ้งเตือน: มีคนมาคอมเมนต์ในโพสต์ของคุณ!`
+}
+function  postShared() {
+    return `🔄 แจ้งเตือน: มีคนแชร์โพสต์ของคุณ!`
+}
+
 
 
 // เมื่อ function นี้ทำงานจะเห็นผลลัพธ์ดังนี้

@@ -6,7 +6,9 @@
 - ให้เขียน function ที่ทำงานตามที่โจทย์กำหนด
 */
 
-// Start Coding Here
+// Start Coding Here|
+//ประกา่ศฟังก์ชัน calculate HOF เ
+const calculate = (num1,num2,calculate) => callback(num1,num2);
 
 
 // เมื่อ function นี้ทำงานจะเห็นผลลัพธ์ดังนี้
